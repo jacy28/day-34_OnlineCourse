@@ -1,0 +1,168 @@
+[
+  {
+    "model": "course.instructor",
+    "pk": 1,
+    "fields": {
+      "name": "Alice Johnson",
+      "email": "alice@example.com"
+    }
+  },
+  {
+    "model": "course.instructor",
+    "pk": 2,
+    "fields": {
+      "name": "Bob Smith",
+      "email": "bob@example.com"
+    }
+  },
+  {
+    "model": "course.instructor",
+    "pk": 3,
+    "fields": {
+      "name": "Carol Lee",
+      "email": "carol@example.com"
+    }
+  },
+
+  {
+    "model": "course.course",
+    "pk": 1,
+    "fields": {
+      "title": "Python Basics",
+      "description": "Learn Python from scratch",
+      "instructors": [1, 2]
+    }
+  },
+  {
+    "model": "course.course",
+    "pk": 2,
+    "fields": {
+      "title": "Django for Beginners",
+      "description": "Build web apps with Django",
+      "instructors": [2, 3]
+    }
+  },
+  {
+    "model": "course.course",
+    "pk": 3,
+    "fields": {
+      "title": "Data Science 101",
+      "description": "Intro to data science",
+      "instructors": [1, 3]
+    }
+  },
+  {
+    "model": "course.course",
+    "pk": 4,
+    "fields": {
+      "title": "JavaScript Essentials",
+      "description": "Learn JS fundamentals",
+      "instructors": [2]
+    }
+  },
+  {
+    "model": "course.course",
+    "pk": 5,
+    "fields": {
+      "title": "React Basics",
+      "description": "Intro to React",
+      "instructors": [3]
+    }
+  },
+
+  {
+    "model": "course.module",
+    "pk": 1,
+    "fields": {
+      "title": "Python Setup",
+      "course": 1
+    }
+  },
+  {
+    "model": "course.module",
+    "pk": 2,
+    "fields": {
+      "title": "Python Data Types",
+      "course": 1
+    }
+  },
+  {
+    "model": "course.module",
+    "pk": 3,
+    "fields": {
+      "title": "Django Models",
+      "course": 2
+    }
+  },
+  {
+    "model": "course.module",
+    "pk": 4,
+    "fields": {
+      "title": "Django Views & Templates",
+      "course": 2
+    }
+  },
+  {
+    "model": "course.module",
+    "pk": 5,
+    "fields": {
+      "title": "Data Science Basics",
+      "course": 3
+    }
+  },
+
+  {
+    "model": "course.lesson",
+    "pk": 1,
+    "fields": {
+      "title": "Installing Python",
+      "content": "Step by step installation guide",
+      "module": 1
+    }
+  },
+  {
+    "model": "course.lesson",
+    "pk": 2,
+    "fields": {
+      "title": "Hello World in Python",
+      "content": "Your first Python program",
+      "module": 1
+    }
+  },
+  {
+    "model": "course.lesson",
+    "pk": 3,
+    "fields": {
+      "title": "Variables and Data Types",
+      "content": "Learn Python variables",
+      "module": 2
+    }
+  },
+  {
+    "model": "course.lesson",
+    "pk": 4,
+    "fields": {
+      "title": "Creating Models in Django",
+      "content": "How to define Django models",
+      "module": 3
+    }
+  },
+  {
+    "model": "course.lesson",
+    "pk": 5,
+    "fields": {
+      "title": "Views in Django",
+      "content": "Function-based and class-based views",
+      "module": 4
+    }
+  },
+  {
+    "model": "course.lesson",
+    "pk": 6,
+    "fields": {
+      "title": "Intro to Pandas",
+      "content": "Basic data manipulation with Pandas",
+      "module": 5
+    }
+  }
+]
